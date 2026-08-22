@@ -1,7 +1,5 @@
 <pre>
-Qasim
-
-computer science student at NUCES.
+Qasim.
 
 most of the things I'm working on these days
 are around low-level systems and
